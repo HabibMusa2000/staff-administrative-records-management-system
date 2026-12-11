@@ -15,7 +15,7 @@ https://secure-crest-portal.vercel.app/
 ## Project Documentation
 
 - Software Requirements Specification (SRS): Five Chapters.
-- Final Project Report: Six Chapters (pending corrections).
+- Final Project Report: Six Chapters.
 
 ## Source Code
 
